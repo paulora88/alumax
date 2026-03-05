@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alumax | Esquadrias de Alumínio em Sorocaba e Região</title>
+  <meta name="description" content="Alumax - Esquadrias de alumínio em Sorocaba e Região. Projetos, orçamento e atendimento via WhatsApp." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar__content">
+      <a class="brand" href="#home">Alumax</a>
+
+      <nav class="nav">
+        <a href="#projetos">Projetos</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+
+      <a class="btn btn--primary" id="btnWhatsTop" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <h1>Esquadrias de Alumínio em <span class="muted">Sorocaba e Região</span></h1>
+          <p class="lead">
+            Fachadas, portas, janelas, coberturas e soluções sob medida.
+            Atendimento rápido e orçamento pelo WhatsApp.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" id="btnWhatsHero" target="_blank" rel="noopener">Solicitar orçamento</a>
+            <a class="btn" href="#projetos">Ver projetos</a>
+          </div>
+
+          <div class="badges">
+            <span class="badge">Sob medida</span>
+            <span class="badge">Acabamento premium</span>
+            <span class="badge">Sorocaba e Região</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Projetos</h2>
+          <p>Alguns destaques (Reels).</p>
+        </div>
+
+        <div class="grid grid--3">
+          <!-- ✅ Como pegar o link: abra o Reel no Instagram > "Copiar link" -->
+          <div class="card">
+            <p class="muted">Antes e depois</p>
+
+            <blockquote class="instagram-media"
+              data-instgrm-permalink="https://www.instagram.com/reel/C2LRJLpP60Y/"
+              data-instgrm-version="14"></blockquote>
+          </div>
+
+          <div class="card">
+            <p class="muted">Acompanhe a montagem da Porta 4 folhas linha GOLD</p>
+
+            <blockquote class="instagram-media"
+              data-instgrm-permalink="https://www.instagram.com/reel/C2KQSO2O_vr/"
+              data-instgrm-version="14"></blockquote>
+          </div>
+
+          <div class="card">
+            <p class="muted">Porta gold com persiana motorizada - mescla de perfis preto e amadeirado</p>
+
+            <blockquote class="instagram-media"
+              data-instgrm-permalink="https://www.instagram.com/reel/C9FqdYDuZnE/"
+              data-instgrm-version="14"></blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="orcamento" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Orçamento</h2>
+          <p>Chame no WhatsApp e envie as informações abaixo para agilizar.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <h3>O que enviar</h3>
+            <ol class="steps">
+              <li>Foto do local / projeto</li>
+              <li>Medidas aproximadas</li>
+              <li>Cidade e bairro</li>
+              <li>Tipo (janela, porta, fachada, cobertura)</li>
+              <li>Preferência de cor e vidro (se houver)</li>
+            </ol>
+            <a class="btn btn--primary btn--full" id="btnWhatsOrc" target="_blank" rel="noopener">Solicitar orçamento no WhatsApp</a>
+          </div>
+
+          <div class="card">
+            <h3>Atendimento</h3>
+            <p><strong>Sorocaba e Região</strong></p>
+            <p class="muted">Retorno rápido pelo WhatsApp.</p>
+
+            <div class="contact">
+              <div>
+                <div class="label">WhatsApp</div>
+                <div class="value" id="whatsText"></div>
+              </div>
+              <div>
+                <div class="label">Instagram</div>
+                <div class="value"><a href="https://www.instagram.com/alumax.vendas1/" target="_blank" rel="noopener">@alumax.vendas1</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Sobre</h2>
+          <!-- <p>Conte aqui a história da Alumax, diferenciais, tempo de mercado, equipe, garantia, etc.</p> -->
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <h3>Quem somos</h3>
+            <p>
+              A Alumax atende Sorocaba e Região com soluções em esquadrias de alumínio sob medida,
+              com foco em acabamento, vedação e durabilidade.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Diferenciais</h3>
+            <ul class="check">
+              <li>Atendimento consultivo</li>
+              <li>Medição e instalação</li>
+              <li>Materiais e acabamentos de qualidade</li>
+              <li>Projetos residenciais e comerciais</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <span>© <span id="year"></span> Alumax • Sorocaba e Região</span>
+      <a href="#home">Topo</a>
+    </div>
+  </footer>
+
+  <!-- Script oficial do Instagram para renderizar os embeds -->
+<script async src="https://www.instagram.com/embed.js" onload="window.instgrm && window.instgrm.Embeds.process()"></script>
+<script src="script.js"></script>
+</body>
+</html>
